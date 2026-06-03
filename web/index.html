@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>데이터 요청 목록</title>
+  <style>
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ccc; padding: 4px; }
+  </style>
+</head>
+<body>
+  <h1>데이터 요청 목록</h1>
+  <button id="btn" disabled>엑셀 생성 요청</button>
+  <p id="msg">시드 준비 중...</p>
+  <p id="err" hidden></p>
+  <table>
+    <thead>
+      <tr>
+        <th>job_id</th>
+        <th>요청일시</th>
+        <th>시작시간</th>
+        <th>완료시간</th>
+        <th>상태</th>
+        <th>파일경로</th>
+      </tr>
+    </thead>
+    <tbody id="rows"><tr><td colspan="6">로딩...</td></tr></tbody>
+  </table>
+  <script src="app.js"></script>
+</body>
+</html>
